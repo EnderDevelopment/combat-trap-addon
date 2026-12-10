@@ -1,0 +1,13 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:block": {
+    "description": {
+      "identifier": "ctrp:trap_cage_block"
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": { "texture": "ctrp_trap_cage", "render_method": "opaque" }
+      }
+    }
+  }
+}

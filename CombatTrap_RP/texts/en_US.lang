@@ -1,0 +1,5 @@
+{
+  "item.ctrp.combat_trap.name": "Combat Trap",
+  "item.ctrp.combat_trap.desc": "Use while aiming at an enemy to cage them.",
+  "tile.ctrp:trap_cage_block.name": "Trap Cage Block"
+}

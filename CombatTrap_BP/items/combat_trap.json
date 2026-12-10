@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ctrp:combat_trap",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": "combat_trap",
+      "minecraft:display_name": { "value": "item.ctrp.combat_trap.name" },
+      "minecraft:max_stack_size": 16,
+      "minecraft:glint": true,
+      "minecraft:rarity": "epic",
+      "minecraft:cooldown": { "category": "combat_trap", "duration": 5 },
+      "minecraft:use_modifiers": {
+        "use_duration": 1.0,
+        "movement_modifier": 1.0
+      },
+      "minecraft:use_animation": "bow"
+    }
+  }
+}
